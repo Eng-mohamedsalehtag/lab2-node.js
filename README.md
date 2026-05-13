@@ -31,4 +31,4 @@ node app.js
 ## Notes
 
 - Add or change words in `words.txt` to update the game vocabulary.
-- The game uses up to 6 incorrect guesses before ending.
+- The game uses up to 3 incorrect guesses before ending.
