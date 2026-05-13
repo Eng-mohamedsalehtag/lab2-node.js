@@ -1,0 +1,15 @@
+javascript
+programming
+hangman
+keyboard
+terminal
+function
+variable
+algorithm
+developer
+interface
+database
+network
+framework
+component
+typescript
